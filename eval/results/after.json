@@ -1,0 +1,287 @@
+{
+  "change": {
+    "use_aliases": true
+  },
+  "config": {
+    "w_semantic": 0.5,
+    "w_keyword": 0.5,
+    "exact_code_bonus": 1.0,
+    "agreement_bonus": 0.1,
+    "agreement_k": 3,
+    "low_info_penalty": 0.3,
+    "use_aliases": true,
+    "auto_select_min": 0.55,
+    "auto_select_gap": 0.12,
+    "clarify_min": 0.25,
+    "clarify_count": 5
+  },
+  "summary": {
+    "top1": 20,
+    "total": 20,
+    "failing": [],
+    "ranking_top1": 20,
+    "auto_select": 16,
+    "needs_clarification": 4,
+    "no_results": 0,
+    "wrong_auto_select": [],
+    "clarification_contains_expected": 4,
+    "negatives": {
+      "laptop": "no_results",
+      "zzzz-no-match": "no_results",
+      "no": "no_results",
+      "xqzv": "no_results",
+      "office chair": "no_results"
+    }
+  },
+  "rows": [
+    {
+      "query": "hex bolt m12 50",
+      "expected": "P-0001",
+      "got": "P-0001",
+      "status": "needs_clarification",
+      "confidence": 0.67,
+      "options": [
+        "P-0001",
+        "P-0002",
+        "P-0009",
+        "P-0004",
+        "P-0003"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0001"
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected": "P-0001",
+      "got": "P-0001",
+      "status": "selected",
+      "confidence": 1.81,
+      "options": [
+        "P-0001"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0001"
+    },
+    {
+      "query": "18 watt led panel",
+      "expected": "P-0032",
+      "got": "P-0032",
+      "status": "needs_clarification",
+      "confidence": 0.69,
+      "options": [
+        "P-0032",
+        "P-0033"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0032"
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected": "P-0002",
+      "got": "P-0002",
+      "status": "selected",
+      "confidence": 0.71,
+      "options": [
+        "P-0002"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0002"
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected": "P-0011",
+      "got": "P-0011",
+      "status": "selected",
+      "confidence": 1.79,
+      "options": [
+        "P-0011"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0011"
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected": "P-0024",
+      "got": "P-0024",
+      "status": "selected",
+      "confidence": 0.69,
+      "options": [
+        "P-0024"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0024"
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected": "P-0022",
+      "got": "P-0022",
+      "status": "selected",
+      "confidence": 0.92,
+      "options": [
+        "P-0022"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0022"
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected": "P-0018",
+      "got": "P-0018",
+      "status": "needs_clarification",
+      "confidence": 0.84,
+      "options": [
+        "P-0018",
+        "P-0017"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0018"
+    },
+    {
+      "query": "TORQMAX",
+      "expected": "P-0043",
+      "got": "P-0043",
+      "status": "selected",
+      "confidence": 1.76,
+      "options": [
+        "P-0043"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0043"
+    },
+    {
+      "query": "wd40",
+      "expected": "P-0055",
+      "got": "P-0055",
+      "status": "selected",
+      "confidence": 0.81,
+      "options": [
+        "P-0055"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0055"
+    },
+    {
+      "query": "elcb",
+      "expected": "P-0026",
+      "got": "P-0026",
+      "status": "selected",
+      "confidence": 0.65,
+      "options": [
+        "P-0026"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0026"
+    },
+    {
+      "query": "hard hat with vents",
+      "expected": "P-0049",
+      "got": "P-0049",
+      "status": "needs_clarification",
+      "confidence": 0.89,
+      "options": [
+        "P-0049",
+        "P-0048",
+        "P-0051",
+        "P-0053"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0049"
+    },
+    {
+      "query": "rust loosener can",
+      "expected": "P-0055",
+      "got": "P-0055",
+      "status": "selected",
+      "confidence": 0.7,
+      "options": [
+        "P-0055"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0055"
+    },
+    {
+      "query": "disposable hand protection",
+      "expected": "P-0050",
+      "got": "P-0050",
+      "status": "selected",
+      "confidence": 0.73,
+      "options": [
+        "P-0050"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0050"
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected": "P-0052",
+      "got": "P-0052",
+      "status": "selected",
+      "confidence": 0.88,
+      "options": [
+        "P-0052"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0052"
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected": "P-0029",
+      "got": "P-0029",
+      "status": "selected",
+      "confidence": 0.79,
+      "options": [
+        "P-0029"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0029"
+    },
+    {
+      "query": "dynabolt",
+      "expected": "P-0007",
+      "got": "P-0007",
+      "status": "selected",
+      "confidence": 0.79,
+      "options": [
+        "P-0007"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0007"
+    },
+    {
+      "query": "tape measure 5m",
+      "expected": "P-0041",
+      "got": "P-0041",
+      "status": "selected",
+      "confidence": 0.93,
+      "options": [
+        "P-0041"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0041"
+    },
+    {
+      "query": "8 way distribution board",
+      "expected": "P-0028",
+      "got": "P-0028",
+      "status": "selected",
+      "confidence": 0.88,
+      "options": [
+        "P-0028"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0028"
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected": "P-0053",
+      "got": "P-0053",
+      "status": "selected",
+      "confidence": 0.75,
+      "options": [
+        "P-0053"
+      ],
+      "pass": true,
+      "ranking_top1": "P-0053"
+    }
+  ]
+}
