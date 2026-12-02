@@ -1,0 +1,6 @@
+langchain==1.0.4
+langgraph==1.0.3
+langchain-openai>=1.8.4,<2
+scikit-learn
+python-dotenv
+pytest
